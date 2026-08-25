@@ -13,6 +13,10 @@ import io
 import zipfile
 import urllib.request
 import warnings
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+os.environ["OMP_NUM_THREADS"]="1"
+os.environ["MKL_NUM_THREADS"]="1"
 
 import joblib
 import numpy as np
