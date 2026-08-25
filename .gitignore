@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/*.png
+outputs/*.csv
+outputs/*.txt
+models/*.joblib
